@@ -1,0 +1,59 @@
+﻿# Visual Studio and Rider
+.vs/
+.idea/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.cache
+*.log
+*.pdb
+
+# Build outputs
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+*.iml
+
+# NuGet
+*.nupkg
+packages/
+
+# EF Core Migrations (if you keep generated files locally)
+Migrations/**/Snapshot.cs
+
+# Secrets and local settings
+appsettings.Development.json
+appsettings.*.json
+secrets.json
+
+# DotCover
+*.dcvr
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Rider/IDE settings
+*.sln.DotSettings
+
+# Ignore user-specific NuGet cache
+.nuget/
+
+# Ignore publish output
+publish/
+
+# Ignore Rider caches
+.idea/
+
+# Ignore database files
+*.mdf
+*.ldf
+
+# Keep config files tracked explicitly
+!appsettings.json
+
